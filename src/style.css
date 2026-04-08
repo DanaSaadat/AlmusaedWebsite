@@ -1,6 +1,7 @@
 :root {
   /* font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; */
      --font-primary: 'Noto Kufi Arabic';
+     --font-secondary : Almarai;
       --color-primary: #FF7C03 !important;
 
   line-height: 1.5;

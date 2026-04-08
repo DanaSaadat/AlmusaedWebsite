@@ -4,8 +4,8 @@
   <!-- HERO -->
   <section class="page-hero">
     <div class="container position-relative">
-      <h1>المعلمون</h1>
-      <p>تعرف على جميع معلمين منصة المساعد المميزين من هنا</p>
+      <!-- <h1>المعلمون</h1>
+      <p>تعرف على جميع معلمين منصة المساعد المميزين من هنا</p> -->
     </div>
   </section>
 
@@ -50,7 +50,15 @@
                 <span class="subject">{{ teacher.subject }}</span>
                 <span class="teacher-name">{{ teacher.name }}</span>
               </div>
+<div>  
+ <img
+                class="teacherImg"
+                :src="teacher.teacherImg"
+                :alt="teacher.name"
+              />
 
+
+</div>
               <!-- Photo -->
               <img
                 class="card-photo"
@@ -72,41 +80,48 @@
 import { ref, computed } from "vue"
 
 
-  import TeacherAlmusaed from '../assets/TeacherAlmusaed.png'
+  import TeacherAlmusaedUpdate from '../assets/TeacherAlmusaedUpdate.png'
+  import TeacherAlmusaed884 from '../assets/TeacherAlmusaed884.png'
 
 
 const search = ref("")
 
 const teachers = ref([
   {
-    name: " ",
-    subject: " ",
-     image: TeacherAlmusaed
+    name: "مروان المنسي",
+    subject: "اللغة العربية",
+     image: TeacherAlmusaedUpdate,
+     teacherImg : TeacherAlmusaed884
   },
   {
-    name: " ",
-    subject: "",
-   image: TeacherAlmusaed
+     name: "محمد علي",
+    subject: "العلوم",
+   image: TeacherAlmusaedUpdate,
+    teacherImg : TeacherAlmusaed884
   },
   {
-    name: " ",
-    subject: "",
-    image: TeacherAlmusaed
+      name: "سارة يوسف",
+    subject: "اللغة الإنجليزية",
+    image: TeacherAlmusaedUpdate,
+     teacherImg : TeacherAlmusaed884
   },
   {
-    name: " ",
-    subject: " ",
-     image: TeacherAlmusaed
+      name: "عبدالله حسن",
+    subject: "الفيزياء",
+     image: TeacherAlmusaedUpdate,
+       teacherImg : TeacherAlmusaed884
   },
   {
-    name: " ",
-    subject: "",
-     image: TeacherAlmusaed
+    name: "ليلى محمد",
+    subject: "الكيمياء",
+     image: TeacherAlmusaedUpdate,
+       teacherImg : TeacherAlmusaed884
   },
   {
-    name: " ",
-    subject: "",
-     image: TeacherAlmusaed
+    name: " دانة سعدات",
+    subject: "الحاسوب",
+     image: TeacherAlmusaedUpdate,  
+     teacherImg : TeacherAlmusaed884
   }
 ])
 
@@ -123,21 +138,22 @@ const filteredTeachers = computed(() => {
 
 /* ─── PAGE HERO ─── */
 .page-hero {
-  /* background: #ff7c03; */
-  background: linear-gradient(180deg, #FFA34E 0%, #FF7C03 100%);
 
+
+
+  background-image: url("../assets/BannerMobileTeachers.png");
+  background-size: cover;
   padding: 54px 0 40px;
   text-align: center;
   position: relative;
   overflow: hidden;
+
+    background-repeat: no-repeat;
+    /* padding: 197px; */
+    height: 200px;
 }
 
-.page-hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-}
+
 
 .page-hero h1 {
   font-size: 36px;
@@ -294,9 +310,7 @@ const filteredTeachers = computed(() => {
 
 .card-badge {
   position: absolute;
-  top: 0;
-  right: 0;
-  width: 62%;
+
   height: 65%;
   background: var(--orange);
   border-radius: 0 var(--card-radius) 0 60px;
@@ -305,12 +319,16 @@ const filteredTeachers = computed(() => {
   flex-direction: column;
   align-items: flex-end;
   padding: 18px 18px 0 0;
+      top: 69px;
+    right: 0;
+    width: 49%;
 }
 
 .teacher-name {
-  font-size: 17px;
-  font-weight: 900;
-  color: #fff;
+      font-size: 16px;
+    font-weight: 600;
+    color: black;
+    font-family: var(--font-primary);
 }
 
 .card-photo {
@@ -318,9 +336,30 @@ const filteredTeachers = computed(() => {
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: 80%;
-  max-width: 210px;
+  /* width: 80%;
+  max-width: 210px; */
+
+
+  width: 251px;
+    height: 354px;
 }
+.subject{
+  color: white;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: var(--font-secondary);
+}
+.teachers-section{
+  margin-bottom: 90px;
+}
+.teacherImg{
+  position: absolute;
+    z-index: 1;
+    right: 104px;
+    height: 233px;
+    bottom: 0;
+}
+
 @media only screen  and (max-width: 768px){
 
 

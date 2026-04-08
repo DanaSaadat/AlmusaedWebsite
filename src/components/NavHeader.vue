@@ -61,12 +61,14 @@ import logo from '../assets/logo.png'
 
 const menu = [
  { text:"الرئيسية", link:"/" },
- { text:"الدورات", link:"/courses" },
- { text:"المعلمون", link:"/teachers" },
- { text:"من نحن", link:"/about" },
- { text:"نتائج طلابنا", link:"/results" },
- { text:"تواصل معنا", link:"/contact" },
- { text:"تطبيقاتنا", link:"/apps" }
+   { text:"من نحن", link:"/AboutUs" },
+
+//  { text:"الدورات", link:"/courses" },
+ { text:"المعلمون", link:"/teachers" }
+
+//  { text:"نتائج طلابنا", link:"/results" },
+//  { text:"تواصل معنا", link:"/contact" },
+//  { text:"تطبيقاتنا", link:"/apps" }
 ]
 </script>
 

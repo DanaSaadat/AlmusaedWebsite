@@ -10,6 +10,7 @@ import VideosSection from '../components/VideosSection.vue';
 import whySection from '../components/whySection.vue';
 import FAQ  from '../components/FAQ.vue';
 import MathSection from '../components/MathSection.vue';
+import FooterMobile from '../components/FooterMobile.vue';
 
 </script>
 
@@ -25,7 +26,7 @@ import MathSection from '../components/MathSection.vue';
    <whySection></whySection>
    <MathSection></MathSection>
    <FAQ></FAQ>
-
+<FooterMobile></FooterMobile>
    
 
 

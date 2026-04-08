@@ -6,19 +6,9 @@ import { useRoute } from 'vue-router'
 import NavHeader from './components/NavHeader.vue'
 
 import Footer from './components/Footer.vue';
+ import FooterMobile from './components/FooterMobile.vue'
 
-// export default {
-//   components: { NavHeader },
 
-//   computed: {
-//     showHeader() {
-//       if (window.innerWidth <= 768 && this.$route.meta.hideHeaderOnMobile) {
-//         return false
-//       }
-//       return true
-//     }
-//   }
-// }
 const route = useRoute()
 
 const windowWidth = ref(window.innerWidth)
@@ -50,7 +40,8 @@ const showHeader = computed(() => {
 
 
    <router-view />
-   <Footer></Footer>
+   <Footer class="desktop-footer-show"></Footer>
+<FooterMobile class="mobile-footer-show"></FooterMobile>
 
     
 
@@ -61,6 +52,34 @@ const showHeader = computed(() => {
 
 body{
 direction: rtl;
+}
+
+.mobile-footer-show{
+  display: none ;
+}
+.desktop-footer-show{
+  display: block;
+}
+
+/* mobile */
+@media (max-width:768px){
+
+  .mobile-footer-show{
+    display:block;
+  }
+
+  .desktop-footer-show{
+    display:none;
+  }
+
+}
+@media (min-width: 769px) {
+.mobile-footer-show{
+  display: none !important;
+}
+.desktop-footer-show{
+  display: block;
+}
 }
 
 </style>
